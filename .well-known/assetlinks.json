@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.goobnug.twa",
+      "sha256_cert_fingerprints": [
+        "A1:F3:56:2D:13:1A:22:E0:7A:A3:6A:6E:DD:98:EE:92:03:2D:8A:0A:6A:FE:0F:B4:9F:63:67:A2:25:15:BA:31"
+      ]
+    }
+  }
+]
